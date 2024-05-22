@@ -55,7 +55,7 @@
 </table>
 
 # You may be interested in
-### Neofusion theme for neovim
+### Neofusion theme for `neovim`
 
 Check [neofusion.nvim](https://github.com/diegoulloao/neofusion.nvim) ✨
 
