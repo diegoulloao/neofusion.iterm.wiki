@@ -1,1 +1,1 @@
-Welcome to the neofusion.iterm wiki!
+In this wiki you'll find all instructions to make your `iterm2` look exactly as the captures.
